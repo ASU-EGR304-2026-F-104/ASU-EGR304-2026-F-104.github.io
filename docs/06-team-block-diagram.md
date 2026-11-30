@@ -21,7 +21,7 @@ The ribbon connections are numbered based on which spoke of the wheel they conne
 -->
 
 ## Markdown
-[Download the Draw.io source file](https://github.com/user-attachments/files/35443942/TeamBlockDiagram11-25.pdf)
+[Download the zipped Draw.io source files here](TEAMBLOCKDIAGRAMREVISEDzip.zip)
 <!--
 [Download the Draw.io source file](https://github.com/user-attachments/files/34144135/BLOCK.1.pdf)
 -->
