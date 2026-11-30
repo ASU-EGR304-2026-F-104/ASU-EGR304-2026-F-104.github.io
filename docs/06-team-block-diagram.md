@@ -15,7 +15,7 @@ The ribbon connections are numbered based on which spoke of the wheel they conne
 
 
 ## Block Diagram Image
-<img width="4162" height="864" alt="TeamBlockDiagram11-25 drawio" src="https://github.com/user-attachments/assets/319dcc76-def7-4f6c-95ef-234e5ddd4e3f" />
+![BDFINAL](BLOCKDFINAL.drawio.png)
 <!--
 <img width="4162" height="864" alt="BLOCK" src="https://github.com/user-attachments/assets/1afb3329-80c4-448a-8f79-23bb4dbeb890" />
 -->
