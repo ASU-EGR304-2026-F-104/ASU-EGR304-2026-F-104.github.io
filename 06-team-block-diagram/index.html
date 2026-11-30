@@ -826,13 +826,13 @@
 
 <h2 id="introduction-team-block-diagram-for-hamaloya-team-104">Introduction: Team Block Diagram for HaMaLoYa Team 104</h2>
 <p>The block diagram follows the wheel and spoke design, with subsystem 2 - Logan's block - acting as the center of the wheel. The design is set up so there can be two sensors to detect a drowsy driver and two actuators to alert the user. The first subsystem is a photoresistor, detecting how light the surrounding area is. This will help the device detect nighttime as to avoid false alerts during the day. The second subsystem has an accelerometer to detect any jerky motions, like a driver falling asleep. The third subsystem uses a speaker to make a loud noise and keep the driver awake. The final subsystem uses a motor to cause haptic feedback and wake the user up. The wheel and spoke design was chosen so there can be two different checks with the sensors before both actuators go off at the same time.</p>
-<p>The ribbon connections are numbered based on which spoke of the wheel they connect. Connection 1 is between Hannah's and Logan's boards, with an analog signal going through pin 7. Connection 2 is between Logan's and Matthew's boards, with a digital signal going through pin 3. Connection 3 is between Logan's and Yazmin's boards, with a digital signal going through pin 1. All pin 8s are connected to a unified ground to keep the system from short circuiting.</p>
+<p>The ribbon connections are numbered based on which spoke of the wheel they connect. Connection 1 is between Hannah's and Logan's boards, with an analog signal going through pin 7. Connection 2 is between Logan's and Matthew's boards, with a digital signal going through pin 3 from Logan to Matthew's pin 2. Connection 3 is between Logan's and Yazmin's boards, with a digital signal going through pin 4 from Logan's redundancy header to Yazmin's extra GPIO header. All pin 8's are connected to a unified ground to keep the system from short circuiting.</p>
 <h2 id="team-decision-making-process">Team Decision Making Process</h2>
 <p>(discuss team's design and decision making process related to message structure REPLACE THIS SECTION WITH ANSWER)</p>
 <h2 id="list-of-top-5-changes">List of top 5 Changes</h2>
 <p>(Numbered list of the top 5 biggest changes to your software design since the software proposal. Include several sentences for each change describing the issue and how you resolved it. Use the UML diagrams above to support the discussion. REPLACE THIS SECTION WITH ANSWER)</p>
 <h2 id="block-diagram-image">Block Diagram Image</h2>
-<p><img alt="BDFINAL" src="../BLOCKDFINAL.drawio.png" /></p>
+<p><img alt="BDFINAL" src="../BLOCKNEWFNL.drawio.png" /></p>
 <!--
 <img width="4162" height="864" alt="BLOCK" src="https://github.com/user-attachments/assets/1afb3329-80c4-448a-8f79-23bb4dbeb890" />
 -->
