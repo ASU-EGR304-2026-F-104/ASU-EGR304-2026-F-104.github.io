@@ -15,16 +15,15 @@ The ribbon connections are numbered based on which spoke of the wheel they conne
 
 
 ## Block Diagram Image
-![BDFINAL](BLOCKNEWFNL.drawio.png)
-<!--
-<img width="4162" height="864" alt="BLOCK" src="https://github.com/user-attachments/assets/1afb3329-80c4-448a-8f79-23bb4dbeb890" />
--->
+
+
+
+<img width="953" height="209" alt="blockdiagramnewscreenshot" src="https://github.com/user-attachments/assets/95207d5b-dea5-4292-a1df-975a1f330c3a" />
+
 
 ## Markdown
 [Download the zipped Draw.io source files here](TEAMBLOCKDIAGRAMREVISEDzip.zip)
-<!--
-[Download the Draw.io source file](https://github.com/user-attachments/files/34144135/BLOCK.1.pdf)
--->
+
 
 
 ## Team Connection Tables
