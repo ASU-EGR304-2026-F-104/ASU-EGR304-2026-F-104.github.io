@@ -18,7 +18,8 @@ The ribbon connections are numbered based on which spoke of the wheel they conne
 
 
 
-<img width="953" height="209" alt="blockdiagramnewscreenshot" src="https://github.com/user-attachments/assets/95207d5b-dea5-4292-a1df-975a1f330c3a" />
+<img width="1888" height="409" alt="FINalTEAMBLOCK" src="https://github.com/user-attachments/assets/9e76014a-5623-4adc-a7ae-3a18de2cab90" />
+
 
 
 ## Markdown
