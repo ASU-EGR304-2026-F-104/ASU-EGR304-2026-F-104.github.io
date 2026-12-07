@@ -24,7 +24,8 @@ Our goals for the board communication was to be as simple as possible. We have f
 
 
 ## Markdown
-[Download the zipped Draw.io source files here](TEAMBLOCKDIAGRAMREVISEDzip.zip)
+[Download the zipped Draw.io source files here](https://github.com/user-attachments/files/35990643/block_diagram.zip)
+
 
 
 
