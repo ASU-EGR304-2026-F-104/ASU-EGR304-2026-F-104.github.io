@@ -50,7 +50,7 @@ _**Table 1.1**: Team connection between Logan and Matthew_
 | Pin | From | To | Type | Description |
 | :------: | :----: | :----: | :----: | :----: | 
 | 1 | - | - | 0V - 5V Digital | Not used |  
-| 2 | -| Matthew (RA4) | 0V - 5V Digital | Not used |  
+| 2 | -| Matthew (RA4) | 0V - 5V Digital | Motor activation <br> signal |  
 | 3 | Logan (RD2) | - | 0V - 5V Digital | Motor activation <br> signal | 
 | 4 | - | - | 0V - 5V Digital | Not used | 
 | 5 | - | - | 0V - 5V Digital | Not used | 
