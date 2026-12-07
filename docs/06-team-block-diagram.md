@@ -17,8 +17,9 @@ Our goals for the board communication was to be as simple as possible. We have f
 ## Block Diagram Image
 
 
+<img width="2063" height="464" alt="image" src="https://github.com/user-attachments/assets/752acafd-160b-4243-906e-94b8c95264ff" />
 
-<img width="1888" height="409" alt="FINalTEAMBLOCK" src="https://github.com/user-attachments/assets/9e76014a-5623-4adc-a7ae-3a18de2cab90" />
+
 
 
 
