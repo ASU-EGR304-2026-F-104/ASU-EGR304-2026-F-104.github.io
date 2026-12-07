@@ -11,4 +11,8 @@ tags:
 
 <br>
 
+From left to right the order of the boards are: Hannah(photoresistor), Logan, Yazmin and Matthew.
+
+<br>
+
 _Note:_ No CAD files were used for this system. No videos  were taken for this system either.
