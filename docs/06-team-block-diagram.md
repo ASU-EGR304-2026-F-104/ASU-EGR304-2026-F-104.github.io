@@ -8,7 +8,7 @@ The block diagram follows the wheel and spoke design, with subsystem 2 - Logan's
 The ribbon connections are numbered based on which spoke of the wheel they connect. There were some revisions in connections made after production and testing of each subsytem. Connection 1 is between Hannah's and Logan's boards, with an analog signal going through pin 7. Connection 2 is between Logan's and Matthew's boards, with a digital signal going through pin 3 from Logan to Matthew's pin 2. Connection 3 is between Logan's and Yazmin's boards, with a digital signal going through pin 4 from Logan's redundancy header to Yazmin's extra GPIO header. All pin 8's are connected to a unified ground to keep the system from short circuiting.
 
 ## Team Decision Making Process
-(REPLACE THIS SECTION WITH ANSWER discuss team's design and decision making process related to message structure )
+Our goals for the board communication was to be as simple as possible. We have faced enough individual challenges in each of our boards that complicating the design was simply not a good idea. Adding more points of failure in the form of analog or signal communication would have been a tedious and difficult goal. We decided to opt for a simple +5V digital signal to use for our communication. This would simplify all our software along with making sure that everything worked properly together when finished. It would also allow the debug buttons to easily mimic the input or output for each board.
 
 ## List of top 5 Changes
 (REPLACE THIS SECTION WITH ANSWER Numbered list of the top 5 biggest changes to your software design since the software proposal. Include several sentences for each change describing the issue and how you resolved it. Use the UML diagrams above to support the discussion. )
