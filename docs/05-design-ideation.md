@@ -3,7 +3,7 @@ title: Design Ideation
 ---
 
 ## Introduction
-The goals for this step is to generate ideas, rank those ideas and start turning them into workable concepts. We have 3 concepts which are a wearable neck device, a wrist strap/watch device, and a clip on device.
+The design ideation process was used to generate, organize, and evaluate potential solutions for the drowsy-driver detection system. The team began by brainstorming a broad range of possible features and design approaches, then grouped and prioritized these ideas using the previously established user needs and product requirements. From this process, three distinct concepts were developed: a wearable neck device, a smartwatch-based device, and a clip-on device. These concepts were evaluated based on their ability to satisfy the project's highest-priority needs and requirements, ultimately leading to the selection of the wearable neck device for further development.
 
 ## Initial Capture of Design Features
 
@@ -65,9 +65,14 @@ Figure 5.5 Clip On Device
 
 ## Final Concept Selection
 
-From our ideation process, we came up with three candidates that allowed for a drowsy driver alarm in a wearable form factor. Our first idea was a device in the shape of a common portable neck fan, but repurposed to function like an alarm system. Our next idea was an alarm in the shape of a standard wrist watch, that alerted the user through a series of very small and compact subsystems delivered through the wrist. Our final idea was a clip-on device that had the freedom to mount to multiple different surfaces, like a piece of clothing, or the vehicle's AC vents or seatbelts. 
+From our ideation process, we came up with three candidates for implementing the drowsy driver alarm in compact personal or vehicle-mounted form factors. Our first idea was a device in the shape of a common portable neck fan, but repurposed to function like an alarm system. Our next idea was an alarm in the shape of a standard wrist watch, that alerted the user through a series of very small and compact subsystems delivered through the wrist. Our final idea was a clip-on device that had the freedom to mount to multiple different surfaces, like a piece of clothing, or the vehicle's AC vents or seatbelts. 
 
 After developing and comparing the three concepts, our team selected the wearable neck form factor as the overall design. We considered factors such as effectiveness, comfort, ease of use, sensor placement, space for electronics, and the ability to provide reliable alerts. The neck-worn concept provided the best balance of these requirements because it allows the sensors to remain close to the driver for monitoring head movement and posture while also providing space for vibration and audible alert components. Compared with the watch and clip-on concepts, the neck device also provided more room for the required electronics and allowed the components to be integrated into a single wearable system. Based on these considerations and our previously established product requirements, the team determined that the wearable neck design was the strongest concept to continue developing.
+
+
+### Final Design Updates
+
+The overall design direction remained consistent from the initial design ideation through the final implementation. The team continued with the wearable neck-device concept selected during ideation, and no significant changes were made to the overall form factor or intended use of the design. As development progressed, the original concept continued to provide a suitable foundation for meeting the project's user needs and product requirements. Therefore, the original concept images remain representative of the team's selected design direction.
 
 
 
