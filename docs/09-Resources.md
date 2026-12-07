@@ -11,7 +11,7 @@ tags:
 
 <br>
 
-From left to right the order of the boards are: Hannah(photoresistor), Logan, Yazmin and Matthew.
+From left to right the order of the boards are: Hannah, Logan, Yazmin and Matthew.
 
 <br>
 
