@@ -5,7 +5,7 @@ tags:
 - tag2
 ---
 
-## Final Team Sysytem Image
+## Final Team System Image
 
 ![finalteam](TEAMPICTUREE.jpeg)
 
